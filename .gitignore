@@ -2,5 +2,4 @@
 credentials.json
 token.json
 .venv
-#under dev
-main.py
+/__pycache__
